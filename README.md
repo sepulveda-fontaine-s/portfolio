@@ -2,6 +2,14 @@
 
   
 <ul>
+  <li> <a href='https://github.com/sepulveda-fontaine-s/credit-risk-decision-system'>
+    <b>Credit Risk Decision System — Explainable Machine Learning</b>
+    </a>An end-to-end machine learning system developed in Python using XGBoost, SHAP, FastAPI and Docker. Designed to predict calibrated probabilities of default and support credit decisions through cost-sensitive decision policies, explainable AI, constrained counterfactual recourse, fairness diagnostics and data drift monitoring.</a>
+
+  
+    <li> <a href='https://github.com/sepulveda-fontaine-s/multi-agent-studio'> 
+    <b>Multi-Agent AI on AWS — Creative Content Studio<b> 
+    </a>A serverless multi-agent AI system developed in Python and deployed on AWS using CDK, Lambda, Step Functions, Amazon Bedrock, DynamoDB, S3 and Cloudflare Workers AI. Designed to generate, review and refine written and visual content through coordinated AI agents.</a>
 
   <li> <a href='https://github.com/sepulveda-fontaine-s/llm-supervised-fine-tuning'> 
     <b>Production-oriented LLM Self- Supervised fine-tuning<b> 
